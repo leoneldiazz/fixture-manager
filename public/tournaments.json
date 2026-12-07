@@ -1,0 +1,21 @@
+[
+  {
+    "name": "Primera Nacional",
+    "zones": [
+      { "name": "Hilera A", "prefix": "A" },
+      { "name": "Hilera B", "prefix": "B" }
+    ],
+    "start": "2027-02-01",
+    "days": [5, 6, 0],
+    "slots": ["15:30", "18:00", "20:30"],
+    "doubleRound": false
+  },
+  {
+    "name": "Primera B Nacional",
+    "zones": [{ "name": "Zona única", "teams": ["Club 1", "Club 2", "Club 3", "Club 4", "Club 5", "Club 6"] }],
+    "start": "2027-02-08",
+    "days": [6, 0],
+    "slots": ["15:00", "17:30"],
+    "doubleRound": true
+  }
+]
